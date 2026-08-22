@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robot-path-planning"
+version = "2.0.0"
+description = "Multi-robot hospital delivery simulation comparing A*, Dijkstra, Greedy BFS, and a custom Hybrid pathfinding algorithm, with collision-free multi-agent coordination."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+keywords = [
+    "pathfinding", "a-star", "dijkstra", "robotics",
+    "multi-agent", "simulation", "pygame", "algorithms",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Games/Entertainment :: Simulation",
+]
+dependencies = [
+    "pygame>=2.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "matplotlib>=3.8",
+]
+
+[project.scripts]
+robot-sim = "main:main"
+robot-benchmark = "benchmark:main"
+robot-fleet-demo = "multi_robot_demo:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+py-modules = [
+    "map", "algorithms", "scheduler", "ui_pygame", "main",
+    "multi_robot", "multi_robot_demo", "benchmark", "logging_config",
+]

@@ -1,0 +1,22 @@
+{
+  "grid_width": 20,
+  "grid_height": 20,
+  "rooms": [
+    { "id": 1, "r0": 1,  "r1": 5,  "c0": 1, "c1": 3, "door": [3, 3],   "patient": [3, 2],   "label": "Room 1" },
+    { "id": 2, "r0": 7,  "r1": 11, "c0": 1, "c1": 3, "door": [9, 3],   "patient": [9, 2],   "label": "Room 2" },
+    { "id": 3, "r0": 13, "r1": 17, "c0": 1, "c1": 3, "door": [15, 3],  "patient": [15, 2],  "label": "Room 3" },
+    { "id": 4, "r0": 15, "r1": 18, "c0": 5,  "c1": 8,  "door": [15, 6],  "patient": [17, 6],  "label": "Room 4" },
+    { "id": 5, "r0": 15, "r1": 18, "c0": 10, "c1": 13, "door": [15, 11], "patient": [17, 11], "label": "Room 5" },
+    { "id": 6, "r0": 15, "r1": 18, "c0": 15, "c1": 18, "door": [15, 16], "patient": [17, 16], "label": "Room 6" }
+  ],
+  "special_cells": {
+    "charging":  [1, 18],
+    "pharmacy":  [2, 10],
+    "reception": [0, 6],
+    "billing":   [7, 18]
+  },
+  "fixed_obstacles": [
+    [5, 8], [5, 14], [10, 7], [10, 12], [10, 17],
+    [3, 9], [7, 9], [3, 15]
+  ]
+}
